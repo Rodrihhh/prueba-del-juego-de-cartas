@@ -1,0 +1,404 @@
+[{
+    "Cards": [
+    { "name": "Carta 1", "rarity": "Rara", "damage": 10 , "effects": [ { "type": "heal", "value": 25 } ]},
+    { "name": "Carta 2", "rarity": "Común", "damage": 5 , "effects": [ { "type": "burn", "value": 5 } ]},
+    { "name": "Carta 3", "rarity": "Épica", "damage": 20 , "effects": [ { "type": "aoe", "value": 10 }, { "type": "poison", "value": 3 } ]},
+
+    { "name": "Carta 4", "rarity": "Común", "damage": 6 , "effects": [ { "type": "aoe" }, { "type": "burn", "value": 10 }, { "type": "heal", "value": 15 } ]},
+    { "name": "Carta 5", "rarity": "Común", "damage": 7 },
+    { "name": "Carta 6", "rarity": "Común", "damage": 8 },
+    { "name": "Carta 7", "rarity": "Común", "damage": 4 },
+
+    { "name": "Carta 8", "rarity": "Rara", "damage": 12 },
+    { "name": "Carta 9", "rarity": "Rara", "damage": 11 },
+    { "name": "Carta 10", "rarity": "Rara", "damage": 14 },
+    { "name": "Carta 11", "rarity": "Rara", "damage": 9 },
+
+    { "name": "Carta 12", "rarity": "Épica", "damage": 22 },
+    { "name": "Carta 13", "rarity": "Épica", "damage": 24 },
+    { "name": "Carta 14", "rarity": "Épica", "damage": 18 },
+    { "name": "Carta 15", "rarity": "Épica", "damage": 25 },
+
+    { "name": "Carta 16", "rarity": "Legendaria", "damage": 35 },
+    { "name": "Carta 17", "rarity": "Legendaria", "damage": 32 },
+    { "name": "Carta 18", "rarity": "Legendaria", "damage": 40 },
+
+    { "name": "Carta 19", "rarity": "Común", "damage": 6 },
+    { "name": "Carta 20", "rarity": "Rara", "damage": 13 },
+    { "name": "Carta 21", "rarity": "Épica", "damage": 23 },
+    { "name": "Carta 22", "rarity": "Común", "damage": 5 },
+    { "name": "Carta 23", "rarity": "Rara", "damage": 10 },
+    { "name": "Carta 24", "rarity": "Común", "damage": 7 },
+    { "name": "Bombilla", "rarity": "Épica", "damage": 16 },
+    { "name": "Bólter Pesado", "rarity": "Épica", "damage": 16 },
+    { "name": "Linterna Cegadora", "rarity": "Épica", "damage": 12 },
+    { "name": "Aguijón Onírico", "rarity": "Event", "damage": 40 },
+
+
+    {"name": "Portador de la luz", "rarity": "Event", "damage": 90 },
+    { "name": "Palé Caído", "rarity": "Event", "damage": 25 },
+    { "name": "Favor del Ente", "rarity": "Event", "damage": 45 },
+    { "name": "Visión Pyro", "rarity": "Event", "damage": 15 },
+    { "name": "Espada de Favonius", "rarity": "Event", "damage": 26 },
+    { "name": "Ira del Arconte", "rarity": "Event", "damage": 42 },
+    { "name": "Voz Cautivadora", "rarity": "Event", "damage": 14 },
+    { "name": "Beso Drenaje", "rarity": "Event", "damage": 24 },
+    { "name": "Fuerza Lunar", "rarity": "Event", "damage": 40 },
+    { "name": "Aguijón Antiguo", "rarity": "Event", "damage": 13 },
+    { "name": "Espíritu Vengativo", "rarity": "Event", "damage": 25 },
+    { "name": "Espada Sierra", "rarity": "Event", "damage": 27 },
+    { "name": "Exterminatus", "rarity": "Event", "damage": 50 , "effects": [ { "type": "aoe", "value": 100 } ] }
+
+
+
+     ],
+
+    
+    "enemy": [
+        { "name": "Enemigo 1", "health": 30, "damage": 8 , "drop": 18},
+        { "name": "Enemigo 2", "health": 40, "damage": 15 , "drop": 19},
+        { "name": "Enemigo 3", "health": 80, "damage": 5 , "drop": 20},
+        { "name": "Enemigo 4", "health": 45, "damage": 12 , "drop": 21},
+        { "name": "Enemigo 5", "health": 55, "damage": 10 , "drop": 22}
+    ],
+
+    "boss": {
+        "name": "Jefe Final", "health": 200, "damage": 30
+    },
+
+    "player": [
+    { "name": "Bardo","description": "Incluso en los momentos mas tensos es capaz de tocar su musica","pasivas":" Al comienzo de cada turno se cura un 10% de la vida máxima", "health": 100},
+    { "name": "Guerrero", "description": "Un guerrero fuerte y resistente","pasivas":"Tiene un bonus de daño por cada carta usada en combate", "health": 120},
+    { "name": "Mago", "description": "Un mago poderoso con hechizos mágicos","pasivas":"Las cartas magicas tienen un efecto especial", "health": 80},
+    { "name": "Asesino", "description": "Un asesino sigiloso y letal","pasivas":"Puede esquivar ataques enemigos y por cada carta de pelea descartada en el turno aumenta la posivilidad de esquivar (max 50%)", "health": 90}
+    ],
+    
+    "pasivas": [
+    { "name": "Habilidad 1", "description": "Descripción de la habilidad 1" },
+    { "name": "Habilidad 2", "description": "Descripción de la habilidad 2" },
+    { "name": "Habilidad 3", "description": "Descripción de la habilidad 3" },
+    { "name": "Habilidad 4", "description": "Descripción de la habilidad 4" }
+    ],
+
+    "deck_start":[
+    { "name": "Deck Inicial 1", "cards": [ 
+    { "name": "Golpe Básico Bardo", "rarity": "Común", "damage": 6, "owner": "Bardo" },
+    { "name": "Disparo Rápido Bardo", "rarity": "Común", "damage": 7, "owner": "Bardo" },
+    { "name": "Ataque Firme Bardo", "rarity": "Rara", "damage": 12, "owner": "Bardo" },
+    { "name": "Carga Potente Bardo", "rarity": "Rara", "damage": 14, "owner": "Bardo" },
+    { "name": "Combo Ofensivo Bardo", "rarity": "Épica", "damage": 20, "owner": "Bardo" },
+    { "name": "Explosión de Fuerza Bardo", "rarity": "Épica", "damage": 23, "owner": "Bardo" },
+    { "name": "Impacto Supremo Bardo", "rarity": "Legendaria", "damage": 35, "owner": "Bardo" },
+    { "name": "Golpe Certero Bardo", "rarity": "Común", "damage": 5, "owner": "Bardo" },
+    { "name": "Ráfaga Ofensiva Bardo", "rarity": "Rara", "damage": 13,	"owner":"Bardo"},
+    {"name":"Ataque Devastador Bardo","rarity":"Épica","damage":"24","owner":"Bardo"}] },
+
+    { "name": "Deck Inicial 2", "cards": [    
+    { "name": "Espadazo Guerrero", "rarity": "Común", "damage": 7, "owner": "Guerrero" },
+    { "name": "Corte Vertical Guerrero", "rarity": "Común", "damage": 6, "owner": "Guerrero" },
+    { "name": "Embate Guerrero", "rarity": "Rara", "damage": 13, "owner": "Guerrero" },
+    { "name": "Filo Pesado Guerrero", "rarity": "Rara", "damage": 14, "owner": "Guerrero" },
+    { "name": "Ira de Batalla Guerrero", "rarity": "Épica", "damage": 22, "owner": "Guerrero" },
+    { "name": "Golpe Brutal Guerrero", "rarity": "Épica", "damage": 25, "owner": "Guerrero" },
+    { "name": "Espada Legendaria Guerrero", "rarity": "Legendaria", "damage": 38, "owner": "Guerrero" },
+    { "name": "Impacto Defensivo Guerrero", "rarity": "Común", "damage": 5, "owner": "Guerrero" },
+    { "name": "Carga Heroica Guerrero", "rarity": "Rara", "damage": 12, "owner": "Guerrero" },
+    { "name": "Martillo de Guerra Guerrero", "rarity": "Épica", "damage": 23, "owner": "Guerrero" }] },
+
+    { "name": "Deck Inicial 3", "cards": [{ "name": "Bola de Fuego Mago", "rarity": "Común", "damage": 8, "owner": "Mago" },
+    { "name": "Descarga Arcana Mago", "rarity": "Común", "damage": 7, "owner": "Mago" },
+    { "name": "Rayo Místico Mago", "rarity": "Rara", "damage": 14, "owner": "Mago" },
+    { "name": "Explosión Elemental Mago", "rarity": "Rara", "damage": 13, "owner": "Mago" },
+    { "name": "Tormenta Arcana Mago", "rarity": "Épica", "damage": 24, "owner": "Mago" },
+    { "name": "Invocación Ígnea Mago", "rarity": "Épica", "damage": 22, "owner": "Mago" },
+    { "name": "Meteorito Supremo Mago", "rarity": "Legendaria", "damage": 40, "owner": "Mago" },
+    { "name": "Chispa Mágica Mago", "rarity": "Común", "damage": 6, "owner": "Mago" },
+    { "name": "Ritual Arcano Mago", "rarity": "Rara", "damage": 12, "owner": "Mago" },
+    { "name": "Explosión Astral Mago", "rarity": "Épica", "damage": 23, "owner": "Mago" }] },
+
+    { "name": "Deck Inicial 4", "cards": [
+    { "name": "Puñalada Asesino", "rarity": "Común", "damage": 7, "owner": "Asesino" },
+    { "name": "Corte Sombrío Asesino", "rarity": "Común", "damage": 8, "owner": "Asesino" },
+    { "name": "Ataque Sigiloso Asesino", "rarity": "Rara", "damage": 14, "owner": "Asesino" },
+    { "name": "Golpe en la Sombra Asesino", "rarity": "Rara", "damage": 13, "owner": "Asesino" },
+    { "name": "Danza de Cuchillas Asesino", "rarity": "Épica", "damage": 25, "owner": "Asesino" },
+    { "name": "Emboscada Mortal Asesino", "rarity": "Épica", "damage": 24, "owner": "Asesino" },
+    { "name": "Asesinato Perfecto Asesino", "rarity": "Legendaria", "damage": 39, "owner": "Asesino" },
+    { "name": "Golpe Rápido Asesino", "rarity": "Común", "damage": 6, "owner": "Asesino" },
+    { "name": "Veneno Letal Asesino", "rarity": "Rara", "damage": 12, "owner": "Asesino" },
+    { "name": "Sombras Gemelas Asesino", "rarity": "Épica", "damage": 23, "owner": "Asesino" }] }
+    ],
+    
+
+
+    "chests": [
+    { "name": "Deck 1", "cards": [1, 2, 3, 4, 5, 24] },
+    { "name": "Deck 2", "cards": [6, 7, 8, 9, 10, 24] },
+    { "name": "Deck 3", "cards": [11, 12, 13, 14, 15, 24] },
+    { "name": "Deck 4", "cards": [16, 17, 18, 19, 20, 24] },
+    { "name": "Deck 5", "cards": [21, 22, 23, 24] }
+     ],
+
+     "events": [
+        {
+            "title": "El Altar Antiguo",
+            "description": "Encuentras un altar de piedra con runas brillantes. Sientes una energía extraña emanando de él.",
+            "choices": [
+                {
+                    "text": "Tocar las runas (Pierdes 10 de vida, ganas 50 de oro)",
+                    "damage": 10,
+                    "gold": 50
+                },
+                {
+                    "text": "Rezar en el altar (Te curas 20 de vida)",
+                    "heal": 20
+                },
+                {
+                    "text": "Ignorar y seguir adelante",
+                    "nothing": true
+                }
+            ]
+        },
+        {
+            "title": "Mercenario Herido",
+            "description": "Un mercenario te pide ayuda. Te ofrece enseñarte una técnica secreta si le pagas.",
+            "choices": [
+                {
+                    "text": "Pagar 30 de oro (Recibes una carta Épica)",
+                    "cost": 30,
+                    "cardReward": "Épica"
+                },
+                {
+                    "text": "Robarle (Ganas 20 de oro, pierdes 15 de vida en el forcejeo)",
+                    "gold": 20,
+                    "damage": 15
+                }
+            ]
+        }, 
+        {
+            "title": "El Ermitaño Extraño",
+            "description": "Un anciano con una túnica andrajosa te ofrece enseñarte un truco a cambio de un poco de tu sangre.",
+            "choices": [
+                {
+                    "text": "Aceptar el trato (Pierdes 15 de vida)",
+                    "requiredCard": "Bombilla",
+                    "damage": 15,
+                    "cardReward": "Event"
+                },
+                {
+                    "text": "Comprarle el truco por 80 de oro",
+                    "cost": 80,
+                    "cardReward": "Épica"
+                },
+                {
+                    "text": "Rechazar amablemente",
+                    "nothing": true
+                }
+            ]
+        },
+        {
+            "title": "El Cofre Enterrado",
+            "description": "Encuentras un agujero en la tierra que esconde un objeto brillante.",
+            "choices": [
+                {
+                    "text": "Desenterrarlo con cuidado",
+                    "specificCard": "Bombilla",
+                    "gold": 40
+                },
+                {
+                    "text": "Dejarlo en paz",
+                    "nothing": true
+                }
+            ]
+        },
+        {
+            "title": "La Cueva Oscura",
+            "description": "Frente a ti hay una cueva totalmente a oscuras. No puedes ver nada, pero escuchas el tintineo de monedas en el interior.",
+            "choices": [
+                {
+                    "text": "Usar la Bombilla para iluminar (Ganas 100 de oro)",
+                    "requiredCard": "Carta 5",
+                    "gold": 100
+                },
+                {
+                    "text": "Entrar a oscuras (Te tropiezas, pierdes 20 de vida)",
+                    "damage": 20
+                },
+                {
+                    "text": "Mejor no entrar",
+                    "nothing": true
+                }
+            ]
+        },
+        {
+            "title": "El Guardián de la Puerta",
+            "description": "Una estatua cobra vida y bloquea tu camino. 'Entrégame la Bombilla para iluminar mi eternidad y te recompensaré con riquezas', dice con voz de piedra.",
+            "choices": [
+                {
+                    "text": "Entregar la Bombilla (Pierdes la carta, ganas 200 de oro)",
+                    "requiredCard": "Bombilla",
+                    "consumeRequiredCard": true,
+                    "gold": 200
+                },
+                {
+                    "text": "Luchar contra él (Pierdes 30 de vida)",
+                    "damage": 30
+                },
+                {
+                    "text": "Huir cobardemente",
+                    "nothing": true
+                }
+            ]
+        },
+        
+        {
+            "title": "El Mesías de un mundo a oscuras",
+            "description": "Te encuentras con un niño pequeño que lleva un sombrero enorme, una bufanda larga y tiene unos grandes ojos amarillos. Parece perdido y te pregunta con voz tímida si, por casualidad, has visto el 'Sol' de su mundo.",
+            "choices": [
+                {
+                    "text": "Entregarle la 'Bombilla' (Pierdes la carta, ganas una carta Legendaria y te curas 50 de vida)",
+                    "requiredCard": "Bombilla",
+                    "consumeRequiredCard": true,
+                    "specificCard": "Portador de la luz",
+                    "heal": 50
+                },
+                {
+                    "text": "Invitarle a unos panqueques calientes (Pagas 30 de oro, te regala una carta Épica)",
+                    "cost": 30,
+                    "cardReward": "Épica"
+                },
+                {
+                    "text": "Acariciarle y decirle 'Eres un gato muy lindo' ",
+                    "damage": 5
+                },
+                {
+                    "text": "Decirle que solo tienes una oportunidad y seguir tu camino",
+                    "nothing": true
+                }
+            ]
+        },
+        {
+            "title": "La Niebla y el Latido",
+            "description": "Una espesa niebla negra te envuelve. De repente, empiezas a escuchar un latido en tu pecho que se vuelve cada vez más rápido y fuerte. Frente a ti hay un extraño motor oxidado y, a lo lejos, una figura siniestra se acerca.",
+            "choices": [
+                {
+                    "text": "Reparar el motor desesperadamente (Pierdes 15 de vida por el estrés, ganas la carta 'Palé Caído')",
+                    "damage": 15,
+                    "specificCard": "Palé Caído"
+                },
+                {
+                    "text": "Esconderte en una taquilla roja (El asesino pasa de largo, te curas 15 de vida por el descanso)",
+                    "heal": 15
+                },
+                {
+                    "text": "Cegarlo con la Linterna (Requiere carta, ganas 150 de oro y escapas por la trampilla)",
+                    "requiredCard": "Linterna Cegadora",
+                    "gold": 150
+                },
+                {
+                    "text": "Ofrecer tu sangre al 'Ente' (Pierdes 30 de vida, ganas la carta 'Favor del Ente')",
+                    "damage": 30,
+                    "specificCard": "Favor del Ente"
+                }
+            ]
+        },
+        {
+            "title": "La Guía Flotante y las Estrellas",
+            "description": "Una pequeña hada flotante aparece de la nada. Dice ser 'la mejor compañera de viaje' del mundo. Señala al cielo y te ofrece intercambiar tu oro por unas extrañas piedras brillantes llamadas 'Protogemas' para pedir un deseo a las estrellas fugaces.",
+            "choices": [
+                {
+                    "text": "Pedir un Deseo al Gachapón (Pagas 60 de oro, ganas una carta Legendaria asegurada)",
+                    "cost": 60,
+                    "cardReward": "Legendaria"
+                },
+                {
+                    "text": "Llamarla 'Comida de Emergencia' (Se enfada y te golpea, pierdes 5 de vida pero consigues la 'Visión Pyro')",
+                    "damage": 5,
+                    "specificCard": "Visión Pyro"
+                },
+                {
+                    "text": "Ignorarla y rezar en la Estatua de los Siete cercana (Te curas 30 de vida)",
+                    "heal": 30
+                },
+                {
+                    "text": "Guardar tu oro para el próximo banner (Te vas sin hacer nada)",
+                    "nothing": true
+                }
+            ]
+        },
+        {
+            "title": "El Claro de las Hadas",
+            "description": "Llegas a un prado lleno de flores brillantes. En el centro, un hermoso zorro rosado con cintas baila alegremente. Te mira con sus grandes ojos azules y extiende una de sus cintas hacia ti. ¡Es un Sylveon salvaje!",
+            "choices": [
+                {
+                    "text": "Darle un Pokélito dulce (Pagas 50 de oro, ganas su confianza y la carta 'Fuerza Lunar')",
+                    "cost": 50,
+                    "specificCard": "Fuerza Lunar"
+                },
+                {
+                    "text": "Dejarte envolver por sus cintas (El aura feérica te relaja, te curas 40 de vida)",
+                    "heal": 40
+                },
+                {
+                    "text": "Intentar capturarlo a la fuerza (Se asusta, usa Voz Cautivadora y pierdes 20 de vida)",
+                    "damage": 20
+                },
+                {
+                    "text": "Admirarlo desde lejos para no asustarlo (Te vas tranquilamente)",
+                    "nothing": true
+                }
+            ]
+        },
+        {
+            "title": "El Cartógrafo Tarareante",
+            "description": "Te adentras en unas cavernas oscuras y escuchas un alegre tarareo ('Hmm hm hm hm...'). Un simpático insecto con gafas está rodeado de pergaminos dibujando un mapa. A su lado, descansa un antiguo banco de hierro forjado bajo la luz de una farola.",
+            "choices": [
+                {
+                    "text": "Comprarle el mapa con 'Geo' (Pagas 50 de oro, descubres un secreto y ganas la carta 'Espíritu Vengativo')",
+                    "cost": 50,
+                    "specificCard": "Espíritu Vengativo"
+                },
+                {
+                    "text": "Sentarte a descansar en el banco de hierro (Recuperas tus fuerzas, te curas 40 de vida)",
+                    "heal": 40
+                },
+                {
+                    "text": "Leer su mente con el Aguijón Onírico (Requiere carta, ves sus sueños de aventuras y encuentras 120 de oro oculto)",
+                    "requiredCard": "Aguijón Onírico",
+                    "gold": 120
+                },
+                {
+                    "text": "Atacarlo sin piedad (Su esposa Iselda aparece de la nada y te da una paliza, pierdes 25 de vida)",
+                    "damage": 25
+                }
+            ]
+        },
+        {
+            "title": "El Inquisidor Implacable",
+            "description": "Un imponente hombre cubierto de sellos de pureza y armadura pesada, bloquea tu camino. Te apunta con su pistola y te exige que demuestres tu lealtad al Dios Emperador de la Humanidad o serás purgado.",
+            "choices": [
+                {
+                    "text": "Pagar el Diezmo Imperial (Pagas 60 de oro, el Inquisidor asiente y te entrega una 'Espada Sierra')",
+                    "cost": 60,
+                    "specificCard": "Espada Sierra"
+                },
+                {
+                    "text": "Entregar armamento para la Cruzada (Requiere 'Bólter Pesado', lo pierdes pero te confían el botón del 'Exterminatus')",
+                    "requiredCard": "Bólter Pesado",
+                    "consumeRequiredCard": true,
+                    "specificCard": "Exterminatus"
+                },
+                {
+                    "text": "Rezar al Dios Emperador (La luz del Astronomicón te protege, te curas 30 de vida)",
+                    "heal": 30
+                },
+                {
+                    "text": "Gritar '¡Sangre para el Dios de la Sangre!' (Eres declarado hereje y acribillado, pierdes 40 de vida)",
+                    "damage": 40
+                }
+            ]
+        }
+    ]
+
+
+}]
